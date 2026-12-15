@@ -837,6 +837,12 @@
 
   /* Purchase: data-details toggle stays wired but is reached from the bell / menu */
   #checksBtn{display:none !important;}
+  /* filter dropdowns open ABOVE the cards below them (frosted cards are their own layers) */
+  .filter-bar{position:relative;z-index:30;}
+  .filter-bar:has(.multiselect.open){z-index:45;}
+  .multiselect.open{z-index:46;}
+  .multiselect-panel{z-index:47;background:var(--solid) !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;}
+
 </style>
 </head>
 <body>
